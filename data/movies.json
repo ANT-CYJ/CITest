@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T08:21:14.604Z",
+  "generatedAt": "2026-11-30T09:09:38.757Z",
   "source": "TMDb movie/now_playing?region=CN",
   "movies": [
     {
@@ -8,8 +8,8 @@
       "originalTitle": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
       "releaseDate": "2026-11-20",
-      "rating": 7.8,
-      "voteCount": 246,
+      "rating": 7.7,
+      "voteCount": 470,
       "overview": "改编自苏珊·柯林斯的同名小说。故事发生在《饥饿游戏》事件发生前24年，讲述第50届饥饿游戏（第二次四分区叛乱纪念赛）抽签日当天，年轻的黑密斯·阿伯纳西被选中参赛的故事。",
       "poster": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
@@ -37,7 +37,13 @@
           "id": 4744857,
           "name": "Joseph Zada",
           "character": "Haymitch Abernathy",
-          "profile": "https://image.tmdb.org/t/p/w185/7CUBF2zZpk9iFetHPfGFj9kOIx2.jpg"
+          "profile": "https://image.tmdb.org/t/p/w185/9im3Kn4J41tK2j90E3YhKbjd8qg.jpg"
+        },
+        {
+          "id": 1172108,
+          "name": "麦肯娜·格瑞丝",
+          "character": "Maysilee Donner / Merrilee Donner",
+          "profile": "https://image.tmdb.org/t/p/w185/sK0CVa56IIpFhCDrcXSTqPWxNbx.jpg"
         },
         {
           "id": 88124,
@@ -56,12 +62,6 @@
           "name": "格伦·克洛斯",
           "character": "Drusilla Sickle",
           "profile": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
-        },
-        {
-          "id": 1172108,
-          "name": "麦肯娜·格瑞丝",
-          "character": "Maysilee / Merrilee Donner",
-          "profile": "https://image.tmdb.org/t/p/w185/sK0CVa56IIpFhCDrcXSTqPWxNbx.jpg"
         },
         {
           "id": 1842860,
@@ -85,16 +85,258 @@
       "trailer": null
     },
     {
+      "id": 1538497,
+      "title": "魔法秘境",
+      "originalTitle": "Hexed",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "rating": 6.5,
+      "voteCount": 63,
+      "overview": "一名冲动、不拘一格的少女比莉意外发现自己拥有隐藏的魔法能力，由此进入广阔的女巫王国赫克塞。她与谨慎的母亲艾丽丝联手，揭开可能改变女巫世界的家族秘密。",
+      "poster": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "genres": [
+        "冒险",
+        "动画",
+        "奇幻",
+        "家庭",
+        "喜剧"
+      ],
+      "runtime": 103,
+      "tagline": null,
+      "status": "Released",
+      "originalLanguage": "en",
+      "productionCompanies": [
+        "Walt Disney Animation Studios",
+        "Walt Disney Animation Studios"
+      ],
+      "director": {
+        "id": 1461394,
+        "name": "杰森·汉德"
+      },
+      "cast": [
+        {
+          "id": 130640,
+          "name": "海莉·斯坦菲尔德",
+          "character": "Billie Doe (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+        },
+        {
+          "id": 80591,
+          "name": "拉什达·琼斯",
+          "character": "Alice Doe (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/cgWGm9eYCretBWeljPVtpRV7n6V.jpg"
+        },
+        {
+          "id": 1038,
+          "name": "朱迪·福斯特",
+          "character": "Queen Celeste (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg"
+        },
+        {
+          "id": 27740,
+          "name": "沃尔顿·戈金斯",
+          "character": "Beef Roger Crummchuk (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg"
+        },
+        {
+          "id": 31903,
+          "name": "亨利·温克勒",
+          "character": "Nigel (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/c35LVOjB1gbY5iYzhN9PGIXUHWt.jpg"
+        },
+        {
+          "id": 221018,
+          "name": "丹·史蒂文斯",
+          "character": "Hieronymous / Crystal Ball Greeter (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+        },
+        {
+          "id": 224197,
+          "name": "布伦特·吉尔曼",
+          "character": "Principal Huggins (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/ub2IuMWFNQGYghHTPq0lpmn2Ue0.jpg"
+        },
+        {
+          "id": 30364,
+          "name": "特蕾西·乌尔曼",
+          "character": "Quill (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/cmug3uUXKBo9fhCcJk3pkgt1nvM.jpg"
+        }
+      ],
+      "trailer": null
+    },
+    {
+      "id": 1400940,
+      "title": "泥面人",
+      "originalTitle": "Clayface",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "rating": 7.4,
+      "voteCount": 505,
+      "overview": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。",
+      "poster": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "genres": [
+        "恐怖",
+        "惊悚",
+        "科幻"
+      ],
+      "runtime": 109,
+      "tagline": "「面」对恐惧",
+      "status": "Released",
+      "originalLanguage": "en",
+      "productionCompanies": [
+        "DC Studios",
+        "Domain Entertainment",
+        "6th & Idaho Motion Picture Company",
+        "Troll Court Entertainment"
+      ],
+      "director": {
+        "id": 63306,
+        "name": "詹姆斯·沃特金斯"
+      },
+      "cast": [
+        {
+          "id": 1327945,
+          "name": "汤姆·里斯·哈里斯",
+          "character": "Matt Hagen / Clayface",
+          "profile": "https://image.tmdb.org/t/p/w185/mbbrNtHJ3jPg3An9aXVS5Tk2QtE.jpg"
+        },
+        {
+          "id": 1537686,
+          "name": "娜奥米·阿基",
+          "character": "Caitlyn Corr",
+          "profile": "https://image.tmdb.org/t/p/w185/dijwuTAEZUzQtoJfK49S4X80fQw.jpg"
+        },
+        {
+          "id": 1665,
+          "name": "埃迪·马森",
+          "character": "Frank Fitzpatrick",
+          "profile": "https://image.tmdb.org/t/p/w185/9atfOgIxhfOKvv2be8HEp6SzOct.jpg"
+        },
+        {
+          "id": 2978,
+          "name": "麦克思·明格拉",
+          "character": "John Borrelli",
+          "profile": "https://image.tmdb.org/t/p/w185/AhVDxsOOoAnwwVBL7ZY8W0mGsYJ.jpg"
+        },
+        {
+          "id": 93236,
+          "name": "大卫·丹西克",
+          "character": "Markos Szabo",
+          "profile": "https://image.tmdb.org/t/p/w185/q5wLADc6yYd3owxSEG8VKbf7YWV.jpg"
+        },
+        {
+          "id": 3286781,
+          "name": "Francesca Corney",
+          "character": "Rosie",
+          "profile": "https://image.tmdb.org/t/p/w185/gWrfDceEVrucnZjkUQ6yUdIcZVH.jpg"
+        },
+        {
+          "id": 4577931,
+          "name": "Ruby Sear",
+          "character": "Theresa",
+          "profile": "https://image.tmdb.org/t/p/w185/hNlLm6NaHPjakDJhPEY1suGcxKi.jpg"
+        },
+        {
+          "id": 1815694,
+          "name": "威尔·科班",
+          "character": "Bones",
+          "profile": "https://image.tmdb.org/t/p/w185/73REwJckTBMNJoiGIrrGhcCdTqf.jpg"
+        }
+      ],
+      "trailer": null
+    },
+    {
+      "id": 438631,
+      "title": "沙丘",
+      "originalTitle": "Dune",
+      "year": 2021,
+      "releaseDate": "2021-10-22",
+      "rating": 7.8,
+      "voteCount": 16081,
+      "overview": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。",
+      "poster": "https://image.tmdb.org/t/p/w500/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "genres": [
+        "科幻",
+        "冒险"
+      ],
+      "runtime": 156,
+      "tagline": "预见命运，主宰未来。",
+      "status": "Released",
+      "originalLanguage": "en",
+      "productionCompanies": [
+        "Legendary Pictures"
+      ],
+      "director": {
+        "id": 137427,
+        "name": "丹尼斯·维伦纽瓦"
+      },
+      "cast": [
+        {
+          "id": 1190668,
+          "name": "提莫西·查拉梅",
+          "character": "Paul Atreides",
+          "profile": "https://image.tmdb.org/t/p/w185/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        },
+        {
+          "id": 933238,
+          "name": "丽贝卡·弗格森",
+          "character": "Lady Jessica Atreides",
+          "profile": "https://image.tmdb.org/t/p/w185/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+        },
+        {
+          "id": 25072,
+          "name": "奥斯卡·伊萨克",
+          "character": "Duke Leto Atreides",
+          "profile": "https://image.tmdb.org/t/p/w185/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+        },
+        {
+          "id": 117642,
+          "name": "杰森·莫玛",
+          "character": "Duncan Idaho",
+          "profile": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+        },
+        {
+          "id": 1640,
+          "name": "斯特兰·斯卡斯加德",
+          "character": "Baron Vladimir Harkonnen",
+          "profile": "https://image.tmdb.org/t/p/w185/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg"
+        },
+        {
+          "id": 196179,
+          "name": "斯蒂芬·亨德森",
+          "character": "Thufir Hawat",
+          "profile": "https://image.tmdb.org/t/p/w185/z2weSPo4sdMNj47tP5o0me41r2z.jpg"
+        },
+        {
+          "id": 16851,
+          "name": "乔什·布洛林",
+          "character": "Gurney Halleck",
+          "profile": "https://image.tmdb.org/t/p/w185/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+        },
+        {
+          "id": 3810,
+          "name": "哈维尔·巴登",
+          "character": "Stilgar",
+          "profile": "https://image.tmdb.org/t/p/w185/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+        }
+      ],
+      "trailer": null
+    },
+    {
       "id": 1117898,
       "title": "戴帽子的猫",
       "originalTitle": "The Cat in the Hat",
       "year": 2026,
       "releaseDate": "2026-11-06",
-      "rating": 7,
-      "voteCount": 34,
+      "rating": 7.4,
+      "voteCount": 37,
       "overview": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
       "poster": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
       "genres": [
         "动画",
         "奇幻",
@@ -120,7 +362,7 @@
         {
           "id": 19278,
           "name": "比尔·哈德尔",
-          "character": "The Cat in the Hat (voice)",
+          "character": "Cat in the Hat (voice)",
           "profile": "https://image.tmdb.org/t/p/w185/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
         },
         {
@@ -169,161 +411,80 @@
       "trailer": null
     },
     {
-      "id": 1255833,
-      "title": "鲸口脱险",
-      "originalTitle": "Whalefall",
+      "id": 1316427,
+      "title": "七犬特攻：沙漠惊天",
+      "originalTitle": "7 كلاب",
       "year": 2026,
-      "releaseDate": "2026-10-16",
-      "rating": 6.6,
-      "voteCount": 149,
-      "overview": "一场突如其来的意外，让他被巨鲸吞入腹中。受困于漆黑鲸腹之中，他仅剩 一小时氧气。在与时间赛跑、与恐惧正面交锋的同时，父亲留给他的技能，或许正是他逃出生天的唯一希望。",
-      "poster": "https://image.tmdb.org/t/p/w500/dGDJlUMPbLPavjrpMwUhmDHCBMB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 5.8,
+      "voteCount": 16,
+      "overview": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
+      "poster": "https://image.tmdb.org/t/p/w500/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
       "genres": [
-        "惊悚"
+        "动作",
+        "喜剧"
       ],
-      "runtime": 106,
+      "runtime": 108,
       "tagline": null,
       "status": "Released",
-      "originalLanguage": "en",
+      "originalLanguage": "ar",
       "productionCompanies": [
-        "Imagine Entertainment",
-        "20th Century Studios",
-        "Jurassic Party"
+        "General Entertainment Authority",
+        "Riyadh Season"
       ],
       "director": {
-        "id": 1295292,
-        "name": "布莱恩·达菲尔德"
+        "id": 1399841,
+        "name": "阿迪尔·埃尔·阿比"
       },
       "cast": [
         {
-          "id": 148992,
-          "name": "奥斯汀·艾布拉姆斯",
-          "character": "Jay Gardiner",
-          "profile": "https://image.tmdb.org/t/p/w185/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
+          "id": 232318,
+          "name": "艾哈迈德·埃兹",
+          "character": "Khaled Al-Azzazi",
+          "profile": "https://image.tmdb.org/t/p/w185/mgQhox7AbzVsQ8xeTZvkK5Gvkd4.jpg"
         },
         {
-          "id": 16851,
-          "name": "乔什·布洛林",
-          "character": "Mitt Gardiner",
-          "profile": "https://image.tmdb.org/t/p/w185/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+          "id": 140869,
+          "name": "卡里姆·阿卜杜勒·阿齐兹",
+          "character": "Ghali Abu Daoud",
+          "profile": "https://image.tmdb.org/t/p/w185/2BOyYiFfU1nCPjehs2RCCTmXIxu.jpg"
         },
         {
-          "id": 1951,
-          "name": "伊丽莎白·苏",
-          "character": "Zara Gardiner",
-          "profile": "https://image.tmdb.org/t/p/w185/1pmjDSLvOuqKW1P2KRPlpFMeUFe.jpg"
+          "id": 28782,
+          "name": "莫妮卡·贝鲁奇",
+          "character": "Giulia Leone",
+          "profile": "https://image.tmdb.org/t/p/w185/7g3k3u2gZpE7XU8GRYwHDuN1jlM.jpg"
         },
         {
-          "id": 40543,
-          "name": "约翰·奥提兹",
-          "character": "Hewey",
-          "profile": "https://image.tmdb.org/t/p/w185/o2SOFI53N6Gv5S3fDEBNbeimbzY.jpg"
+          "id": 1622832,
+          "name": "塔拉·埃马德",
+          "character": "Captain Claire",
+          "profile": "https://image.tmdb.org/t/p/w185/oNS3ui8NT6VWPIDERi2igvN82Tf.jpg"
         },
         {
-          "id": 530618,
-          "name": "简·利维",
-          "character": "Eva Gardiner",
-          "profile": "https://image.tmdb.org/t/p/w185/iYyWPOOpZgAqZK6IddSaD4R9QW3.jpg"
-        },
-        {
-          "id": 1568101,
-          "name": "埃米莉·拉德",
-          "character": "Nan Gardiner",
-          "profile": "https://image.tmdb.org/t/p/w185/vVl4ABlqUuh5n1M2B9AOOa9r6kV.jpg"
-        },
-        {
-          "id": 2356114,
-          "name": "Kamy D. Bruder",
-          "character": "Whale Watcher Man",
-          "profile": "https://image.tmdb.org/t/p/w185/zClbeBZWyCogpRZz9zRQnBSl5X9.jpg"
-        },
-        {
-          "id": 5586848,
-          "name": "Mark Meloro Jr.",
-          "character": "Whale Watcher Man",
+          "id": 5531531,
+          "name": "Sandy Bella",
+          "character": "Jessica",
           "profile": null
-        }
-      ],
-      "trailer": null
-    },
-    {
-      "id": 1477104,
-      "title": "小羊肖恩3：怪兽来袭",
-      "originalTitle": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "year": 2026,
-      "releaseDate": "2026-10-24",
-      "rating": 7.3,
-      "voteCount": 62,
-      "overview": "青苔农场的居民正翘首以盼万圣节的到来，而笨手笨脚的农夫意外毁了羊群心爱的南瓜地。为了解决问题，肖恩化身疯狂科学家，结果事情失控，森林中一只神秘怪兽横空出世。",
-      "poster": "https://image.tmdb.org/t/p/w500/xJDyxCdAmzmkPt5rKrjRFvkZ88D.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
-      "genres": [
-        "动画",
-        "科幻",
-        "喜剧",
-        "家庭"
-      ],
-      "runtime": 81,
-      "tagline": null,
-      "status": "Released",
-      "originalLanguage": "en",
-      "productionCompanies": [
-        "Aardman",
-        "StudioCanal"
-      ],
-      "director": {
-        "id": 1454651,
-        "name": "Steve Cox"
-      },
-      "cast": [
-        {
-          "id": 224354,
-          "name": "Justin Fletcher",
-          "character": "Shaun / Timmy (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/i0cXa3B7P9cWc4j82jowzGIQDaM.jpg"
         },
         {
-          "id": 1212388,
-          "name": "John Sparkes",
-          "character": "The Farmer / Bitzer (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/kP6nILSReaAU0HpoHrs0nOvGLxU.jpg"
+          "id": 2043813,
+          "name": "Hana Al Zahed",
+          "character": "Rabab",
+          "profile": "https://image.tmdb.org/t/p/w185/kOP7v2gKtf13Go5JitGE19ypick.jpg"
         },
         {
-          "id": 7063,
-          "name": "尼娜·索珊娅",
-          "character": "The Vet (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/nKqRWTF8hCsyjiSRCNMyShbmvrg.jpg"
+          "id": 4808,
+          "name": "吉安卡罗·埃斯波西托",
+          "character": "Roman Marks",
+          "profile": "https://image.tmdb.org/t/p/w185/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
         },
         {
-          "id": 124557,
-          "name": "Kate Harbour",
-          "character": "Timmy's Mum (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/9jqX2oO6Eho43x6Q9dWOI93YJnm.jpg"
-        },
-        {
-          "id": 1235023,
-          "name": "Rich Webber",
-          "character": "Shirley (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/zE1gW6zPdX5ISULFXn4JYu3SrVm.jpg"
-        },
-        {
-          "id": 185065,
-          "name": "Emma Tate",
-          "character": "Hazel (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/in8SZAA5dG6wW1LBCU10j1J7W8V.jpg"
-        },
-        {
-          "id": 155527,
-          "name": "Simon Greenall",
-          "character": "The Twins (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/oe6HQ5bqb2uXITUC2s7rXHwfDLN.jpg"
-        },
-        {
-          "id": 22810,
-          "name": "安迪·尼曼",
-          "character": "Nuts (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/9bN9RVoPWmsmV3VBI7hp4VKD9Kg.jpg"
+          "id": 78029,
+          "name": "马丁·劳伦斯",
+          "character": "Martin",
+          "profile": "https://image.tmdb.org/t/p/w185/y3SQzIPUPJpdueb1DkbTYph68nk.jpg"
         }
       ],
       "trailer": null
@@ -335,7 +496,7 @@
       "year": 2026,
       "releaseDate": "2026-10-30",
       "rating": 7.5,
-      "voteCount": 21656,
+      "voteCount": 21693,
       "overview": "不久之前刚刚经历丧妻之痛的约翰·威克（基努·里维斯 Keanu Reeves 饰），未曾料到磨难与折磨接二连三袭来。他那辆1964年的福特老爷车被一伙俄罗斯小混混盯上，旋即引来对方入室抢劫，心爱的狗狗被当场杀死，约翰也遭到无情毒打，那辆老爷车自然被对方抢走。偷车的混混（阿尔菲·艾伦 Alfie Allen 饰）是黑帮大佬维格·塔拉索夫（迈克尔·恩奎斯特 Michael Nyqvist 饰）的儿子，而维格在听说这件事后显得紧张非常，因为约翰有着令人胆战心惊的身份。他曾是名震江湖的冷血杀手，当年替塔拉索夫杀掉不少难缠的对手，后来却为了妻子金盆洗手。愤怒至极的约翰拒绝塔拉索夫的调解，他决定单枪匹马展开复仇……",
       "poster": "https://image.tmdb.org/t/p/w500/5m86tQWN5X1jJ8S3bKPE5D2Ahew.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/ff2ti5DkA9UYLzyqhQfI2kZqEuh.jpg",
@@ -410,13 +571,175 @@
       "trailer": null
     },
     {
+      "id": 1477104,
+      "title": "小羊肖恩3：怪兽来袭",
+      "originalTitle": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "year": 2026,
+      "releaseDate": "2026-10-24",
+      "rating": 7.3,
+      "voteCount": 65,
+      "overview": "青苔农场的居民正翘首以盼万圣节的到来，而笨手笨脚的农夫意外毁了羊群心爱的南瓜地。为了解决问题，肖恩化身疯狂科学家，结果事情失控，森林中一只神秘怪兽横空出世。",
+      "poster": "https://image.tmdb.org/t/p/w500/xJDyxCdAmzmkPt5rKrjRFvkZ88D.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
+      "genres": [
+        "动画",
+        "科幻",
+        "喜剧",
+        "家庭"
+      ],
+      "runtime": 81,
+      "tagline": null,
+      "status": "Released",
+      "originalLanguage": "en",
+      "productionCompanies": [
+        "Aardman",
+        "StudioCanal"
+      ],
+      "director": {
+        "id": 1454651,
+        "name": "Steve Cox"
+      },
+      "cast": [
+        {
+          "id": 224354,
+          "name": "Justin Fletcher",
+          "character": "Shaun / Timmy (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/i0cXa3B7P9cWc4j82jowzGIQDaM.jpg"
+        },
+        {
+          "id": 1212388,
+          "name": "John Sparkes",
+          "character": "The Farmer / Bitzer (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/kP6nILSReaAU0HpoHrs0nOvGLxU.jpg"
+        },
+        {
+          "id": 7063,
+          "name": "尼娜·索珊娅",
+          "character": "The Vet (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/nKqRWTF8hCsyjiSRCNMyShbmvrg.jpg"
+        },
+        {
+          "id": 124557,
+          "name": "Kate Harbour",
+          "character": "Timmy's Mum (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/9jqX2oO6Eho43x6Q9dWOI93YJnm.jpg"
+        },
+        {
+          "id": 1235023,
+          "name": "Rich Webber",
+          "character": "Shirley (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/zE1gW6zPdX5ISULFXn4JYu3SrVm.jpg"
+        },
+        {
+          "id": 185065,
+          "name": "Emma Tate",
+          "character": "Hazel (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/in8SZAA5dG6wW1LBCU10j1J7W8V.jpg"
+        },
+        {
+          "id": 155527,
+          "name": "Simon Greenall",
+          "character": "The Twins (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/oe6HQ5bqb2uXITUC2s7rXHwfDLN.jpg"
+        },
+        {
+          "id": 22810,
+          "name": "安迪·尼曼",
+          "character": "Nuts (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/9bN9RVoPWmsmV3VBI7hp4VKD9Kg.jpg"
+        }
+      ],
+      "trailer": null
+    },
+    {
+      "id": 1100099,
+      "title": "时间里的爱人",
+      "originalTitle": "We Live in Time",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "rating": 7.2,
+      "voteCount": 1475,
+      "overview": "阿尔穆特与托比亚斯因一次意外相遇，人生从此改变。两人相恋、组建家庭，在时间的考验与生活的变故中，学会珍惜彼此相伴的每一刻。",
+      "poster": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
+      "genres": [
+        "爱情",
+        "剧情"
+      ],
+      "runtime": 108,
+      "tagline": null,
+      "status": "Released",
+      "originalLanguage": "en",
+      "productionCompanies": [
+        "Film4 Productions",
+        "SunnyMarch",
+        "Shoebox Films",
+        "StudioCanal UK"
+      ],
+      "director": {
+        "id": 77269,
+        "name": "约翰·克劳利"
+      },
+      "cast": [
+        {
+          "id": 37625,
+          "name": "安德鲁·加菲尔德",
+          "character": "Tobias Durand",
+          "profile": "https://image.tmdb.org/t/p/w185/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+        },
+        {
+          "id": 1373737,
+          "name": "弗洛伦丝·皮尤",
+          "character": "Almut Brühl",
+          "profile": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+        },
+        {
+          "id": 4984032,
+          "name": "Grace Delaney",
+          "character": "Ella",
+          "profile": "https://image.tmdb.org/t/p/w185/pZaiUYfapa7vj6vdFjNQWNS6VUT.jpg"
+        },
+        {
+          "id": 4984038,
+          "name": "Lee Braithwaite",
+          "character": "Jade",
+          "profile": "https://image.tmdb.org/t/p/w185/sUekD712makzFOvg7wg4y1EfuMy.jpg"
+        },
+        {
+          "id": 2014269,
+          "name": "奥伊夫·海因兹",
+          "character": "Skye",
+          "profile": "https://image.tmdb.org/t/p/w185/5Gckrcs7WXkMClFWszNOtuJqRou.jpg"
+        },
+        {
+          "id": 47933,
+          "name": "亚当·詹姆斯",
+          "character": "Simon Maxson",
+          "profile": "https://image.tmdb.org/t/p/w185/5aVa1LgnOzkzsIYdcb1QUTxV5g3.jpg"
+        },
+        {
+          "id": 80149,
+          "name": "道格拉斯·霍奇",
+          "character": "Reginald",
+          "profile": "https://image.tmdb.org/t/p/w185/tENL3Uxt07Rn21o0y0eolwTnkoZ.jpg"
+        },
+        {
+          "id": 1639205,
+          "name": "Amy Morgan",
+          "character": "Leah",
+          "profile": "https://image.tmdb.org/t/p/w185/7KtHxjYwVjLuVE5ysAtDW3Qn1bv.jpg"
+        }
+      ],
+      "trailer": null
+    },
+    {
       "id": 10376,
       "title": "海上钢琴师",
       "originalTitle": "La leggenda del pianista sull'oceano",
       "year": 2019,
       "releaseDate": "2019-11-09",
       "rating": 8.2,
-      "voteCount": 2530,
+      "voteCount": 2533,
       "overview": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
       "poster": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
@@ -489,13 +812,94 @@
       "trailer": null
     },
     {
+      "id": 1720486,
+      "title": "史迪奇抓喵喵",
+      "originalTitle": "Lilo & Scratch",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "rating": 6.8,
+      "voteCount": 6,
+      "overview": "故事设定在2002年原作之后：史迪奇终于在新家庭中过上了幸福安稳的日子，直到莉萝带回家一位新成员——一只粉色的外星小猫喵喵琦。这位新成员捣乱成性、光芒四射，无孔不入地渗透进史迪奇的生活，把他的整个世界搅了个天翻地覆。",
+      "poster": "https://image.tmdb.org/t/p/w500/1XaadQbZVQ27Kk2aekVYC1nUlLX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+      "genres": [
+        "动画",
+        "喜剧",
+        "家庭",
+        "科幻"
+      ],
+      "runtime": 6,
+      "tagline": null,
+      "status": "Released",
+      "originalLanguage": "en",
+      "productionCompanies": [
+        "Walt Disney Animation Studios",
+        "Walt Disney Animation Studios"
+      ],
+      "director": {
+        "id": 2375591,
+        "name": "弗恩·维拉桑托恩"
+      },
+      "cast": [
+        {
+          "id": 66193,
+          "name": "克里斯·桑德斯",
+          "character": "Stitch (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/mrUm1agSL9Kj6dhV6ABVJvrwlie.jpg"
+        },
+        {
+          "id": 3988423,
+          "name": "玛雅·凯洛哈",
+          "character": "Lilo (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/jqsKbBF28V2Oq5tKPR5USkNufwC.jpg"
+        },
+        {
+          "id": 3690411,
+          "name": "Alina Brace",
+          "character": "Mertle (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/pqERAc9vtiZZQP3QY6Lpna8XcCh.jpg"
+        },
+        {
+          "id": 1449707,
+          "name": "彼得·迈克尔",
+          "character": "Jumba (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/A1ph4jVLA1sQmpYOSZ3X0DdQvQs.jpg"
+        },
+        {
+          "id": 2375591,
+          "name": "弗恩·维拉桑托恩",
+          "character": "Scratch (voice)",
+          "profile": "https://image.tmdb.org/t/p/w185/xk9R1RsUOcckKRgcqVqZNbxv12P.jpg"
+        },
+        {
+          "id": 1717780,
+          "name": "Malcon Pierce",
+          "character": "Truck Driver",
+          "profile": "https://image.tmdb.org/t/p/w185/3fF4riCyMpsmnHB8DPbBfxxmVSW.jpg"
+        },
+        {
+          "id": 525908,
+          "name": "Clio Chiang",
+          "character": "Additional Voices (voice)",
+          "profile": null
+        },
+        {
+          "id": 6700186,
+          "name": "Amy McBeth",
+          "character": "Additional Voices (voice)",
+          "profile": null
+        }
+      ],
+      "trailer": null
+    },
+    {
       "id": 1603262,
       "title": "珠穆朗玛：云中彼岸",
       "originalTitle": "Everest: The Other Side",
       "year": 2026,
       "releaseDate": "2026-11-06",
-      "rating": 6.5,
-      "voteCount": 4,
+      "rating": 7,
+      "voteCount": 5,
       "overview": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
       "poster": "https://image.tmdb.org/t/p/w500/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
@@ -520,7 +924,7 @@
           "id": 2523559,
           "name": "Hilaree Nelson",
           "character": "Self",
-          "profile": null
+          "profile": "https://image.tmdb.org/t/p/w185/hRQ5ug22rYrnHFycC6mg7X8zv83.jpg"
         },
         {
           "id": 2523560,
@@ -545,414 +949,6 @@
           "name": "Mikey Schaefer",
           "character": "Self",
           "profile": "https://image.tmdb.org/t/p/w185/ofAL0uF5lb0kKCqx25qU4fK95tb.jpg"
-        }
-      ],
-      "trailer": null
-    },
-    {
-      "id": 18672,
-      "title": "笑傲江湖2：东方不败",
-      "originalTitle": "笑傲江湖II東方不敗",
-      "year": 2026,
-      "releaseDate": "2026-10-30",
-      "rating": 6.6,
-      "voteCount": 138,
-      "overview": "华山派大弟子令狐冲（李连杰 饰）在经历江湖纷争后，本欲与师妹岳灵珊（李嘉欣 饰）及众师弟一同归隐，退出江湖。然而，此时的武林正被一场巨大阴谋笼罩。日月神教教主东方不败（林青霞 饰）凭借绝世武功《葵花宝典》篡权，囚禁了原教主任我行（任世官 饰），并勾结东瀛浪人，意图颠覆朝廷。\r 令狐冲在途中偶遇一位超凡脱俗的神秘女子，两人月下对饮，引为知己，令狐冲更对这位女子暗生情愫。他全然不知，眼前这位佳人，正是他受朋友任盈盈（关之琳 饰）和蓝凤凰（袁洁莹 饰）所托、计划要铲除的魔教枭雄东方不败。\r 与此同时，东方不败为巩固权势，开始铲除教内异己。当令狐冲得知自己的同门师兄弟惨遭东方不败毒手时，他义愤填膺，决心联手任盈盈、向问天（刘洵 饰）以及被救出的任我行，攻上黑木崖，为同门报仇。\r 在最终的决战中，令狐冲震惊地发现，那个与自己有过一段情缘、刻骨铭心的神秘女子，竟然就是他要手刃的仇敌东方不败。爱恨交织与江湖大义在前，两人展开了一场惊天动地的生死对决。东方不败虽武功盖世，但因对令狐冲手下留情，最终坠下悬崖。\r 风波平息后，重掌大权的任我行变得与昔日的东方不败一样专横，开始大肆清除异己。令狐冲看透江湖权力斗争的循环与虚妄，心灰意冷之下，选择携师妹岳灵珊浪迹天涯，真正远离这个纷扰的江湖。",
-      "poster": "https://image.tmdb.org/t/p/w500/yZYzCiF0uGSg6kRkDE1UKzuesaF.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/4hCNxfO3mFYxsrjXKeUgoSOMRtv.jpg",
-      "genres": [
-        "动作",
-        "奇幻",
-        "冒险"
-      ],
-      "runtime": 107,
-      "tagline": "天下风云出我辈,一入江湖岁月催。 皇图霸业谈笑中,不胜人间一场醉",
-      "status": "Released",
-      "originalLanguage": "cn",
-      "productionCompanies": [
-        "Film Workshop",
-        "Mei Ah Laser Disc Co, LTD",
-        "Long Shong Pictures",
-        "Golden Princess Film Productions"
-      ],
-      "director": {
-        "id": 67259,
-        "name": "程小东"
-      },
-      "cast": [
-        {
-          "id": 56830,
-          "name": "林青霞",
-          "character": "Dung Fong Bat Bai",
-          "profile": "https://image.tmdb.org/t/p/w185/slafXnAAWKOapRUzirhydFzeDz5.jpg"
-        },
-        {
-          "id": 1336,
-          "name": "李连杰",
-          "character": "Ling Wu Chung",
-          "profile": "https://image.tmdb.org/t/p/w185/c4s8INzU0ZAujCQ1YmphCmcsNzl.jpg"
-        },
-        {
-          "id": 65987,
-          "name": "关之琳",
-          "character": "Yam Ying Ying",
-          "profile": "https://image.tmdb.org/t/p/w185/pbHKTJaOzFVTD1HNOnPD0RyLMlK.jpg"
-        },
-        {
-          "id": 56816,
-          "name": "李嘉欣",
-          "character": "Kiddo",
-          "profile": "https://image.tmdb.org/t/p/w185/bXIJEJj25l1z2jI32uKHuwZBDAz.jpg"
-        },
-        {
-          "id": 25249,
-          "name": "李子雄",
-          "character": "Hattori Sengun",
-          "profile": "https://image.tmdb.org/t/p/w185/4ajNY6SMdCAbNh0kWCRAl4yrTJ.jpg"
-        },
-        {
-          "id": 127410,
-          "name": "余安安",
-          "character": "Yang Shishi",
-          "profile": "https://image.tmdb.org/t/p/w185/3k3q31QUY7uvvY28end5Pl1jBF5.jpg"
-        },
-        {
-          "id": 579216,
-          "name": "袁洁莹",
-          "character": "Blue Phoenix",
-          "profile": "https://image.tmdb.org/t/p/w185/llUSfx8YXRRvqwhN3NbITGQXm44.jpg"
-        },
-        {
-          "id": 65974,
-          "name": "刘洵",
-          "character": "Zen",
-          "profile": "https://image.tmdb.org/t/p/w185/sNnEnje7gqpOQZR3NWIodvh0ti5.jpg"
-        }
-      ],
-      "trailer": {
-        "key": "ldFO3mD8lNc",
-        "name": "电影 笑傲江湖2：东方不败 预告片1030 2026-10-30上映 程小东 李连杰,林青霞,关之琳 动作,武侠,古装 中国香港 261030",
-        "site": "YouTube",
-        "type": "Trailer"
-      }
-    },
-    {
-      "id": 1239037,
-      "title": "深度安静",
-      "originalTitle": "深度安靜",
-      "year": 2026,
-      "releaseDate": "2026-11-19",
-      "rating": 6.3,
-      "voteCount": 4,
-      "overview": "影片改编自林秀赫同名短篇小说。讲述谕明与依庭相遇于大学图书馆里的深度安静区，两人相爱并走入婚姻，正期待迎接第一个孩子。然而，依庭的意外自杀让谕明陷入混乱与痛苦。他想起依庭在怀孕后变得异常，甚至提出离婚。自责的谕明照顾起依庭的家人，透过深入了解她的家庭后，开始理解她的行径，以及她无法面对自己父亲的原因，真相却让人难以接受。",
-      "poster": "https://image.tmdb.org/t/p/w500/rSi6JslKprYh6i0HSfwBMtXnyDd.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/zmvZs90ocaYhp4MPBCKHK3peALQ.jpg",
-      "genres": [
-        "剧情",
-        "悬疑",
-        "家庭"
-      ],
-      "runtime": 107,
-      "tagline": null,
-      "status": "Released",
-      "originalLanguage": "zh",
-      "productionCompanies": [
-        "Flash Forward Entertainment",
-        "Wind Rises Entertainment",
-        "Oxygen Films"
-      ],
-      "director": {
-        "id": 1083227,
-        "name": "沈可尚"
-      },
-      "cast": [
-        {
-          "id": 126717,
-          "name": "张孝全",
-          "character": "Li Yu-ming",
-          "profile": "https://image.tmdb.org/t/p/w185/jZY7c982XpzwUWmnLxDhP7QaypY.jpg"
-        },
-        {
-          "id": 1222312,
-          "name": "林依晨",
-          "character": "Ko Yi-ting",
-          "profile": null
-        },
-        {
-          "id": 582557,
-          "name": "金士杰",
-          "character": "Professor Ko",
-          "profile": "https://image.tmdb.org/t/p/w185/pQZBMC8ed97f5MNWb64SOlahxGs.jpg"
-        },
-        {
-          "id": 1375776,
-          "name": "丁宁",
-          "character": "Yu-ming's mom",
-          "profile": "https://image.tmdb.org/t/p/w185/dhqOBR5KFPxMRKw18U4lFR60xDT.jpg"
-        },
-        {
-          "id": 3126443,
-          "name": "陈季霞",
-          "character": "Yi-ting's mom",
-          "profile": null
-        },
-        {
-          "id": 1017332,
-          "name": "马志翔",
-          "character": "Huang Zhi-cheng",
-          "profile": "https://image.tmdb.org/t/p/w185/lwwXChc5zdXaMK6Ve8rcj5B8dcO.jpg"
-        },
-        {
-          "id": 1749592,
-          "name": "蔡亘晏",
-          "character": null,
-          "profile": "https://image.tmdb.org/t/p/w185/xlDWgQ5gywdI2gW3hYgezuxbVoC.jpg"
-        },
-        {
-          "id": 2211938,
-          "name": "戴若梅",
-          "character": "Yi-ting's older sister",
-          "profile": null
-        }
-      ],
-      "trailer": null
-    },
-    {
-      "id": 1303336,
-      "title": "落凡尘",
-      "originalTitle": "落凡尘",
-      "year": 2024,
-      "releaseDate": "2024-07-06",
-      "rating": 7.3,
-      "voteCount": 16,
-      "overview": "织女因擅离职守而获罪，逃散的二十八星宿也给人间带来危机。多年后，织女之子金风为替母赎罪，从神界来到人间收服星宿。途中，他意外结识了一心想前往神界寻找母亲的人间少女小凡，两人由此结伴踏上寻星之旅。随着一个个星宿被收服，隐藏在往事背后的秘密也逐渐浮出水面，而金风对凡尘、亲情与自己的选择也有了新的认识……",
-      "poster": "https://image.tmdb.org/t/p/w500/2nXWDju83nclC4vEJ4dkKnLN8gl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/cE04NNHcSVQk1bbQmUuV8Xt7Dh2.jpg",
-      "genres": [
-        "动画",
-        "奇幻"
-      ],
-      "runtime": 118,
-      "tagline": null,
-      "status": "Released",
-      "originalLanguage": "zh",
-      "productionCompanies": [
-        "WinSing Animation",
-        "bilibili",
-        "Zhejiang Dongyang Xiaoyuzhou Film & TV Media",
-        "Youku"
-      ],
-      "director": {
-        "id": 4769443,
-        "name": "钟鼎"
-      },
-      "cast": [
-        {
-          "id": 3411867,
-          "name": "李昕",
-          "character": "金风 (voice)",
-          "profile": null
-        },
-        {
-          "id": 3207770,
-          "name": "刘校妤",
-          "character": "小凡 / 玉露 (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/bH7lP1jHVOMlUEN8lWRfHasDgC0.jpg"
-        },
-        {
-          "id": 2977371,
-          "name": "星潮",
-          "character": "司牧 (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/rhZQQXdT4Gu2Pj0TpjENbjk4O2c.jpg"
-        },
-        {
-          "id": 2199312,
-          "name": "刘琮",
-          "character": "神君 (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/wXl2Jxi9D2hj0DLoTzCGG1xf5jy.jpg"
-        },
-        {
-          "id": 3434824,
-          "name": "孙路路",
-          "character": "牛郎 (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/ktTUzFsYoFCCYN64m7EV9CTogiZ.jpg"
-        },
-        {
-          "id": 2720416,
-          "name": "关帅",
-          "character": "文昌星君 (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/1rTmvuKnSKQs2DqDTKfWBWaIOmi.jpg"
-        },
-        {
-          "id": 4561980,
-          "name": "付博文",
-          "character": "土地神 (voice)",
-          "profile": "https://image.tmdb.org/t/p/w185/itG87Ow6fqWah90ccO1LJIpypTG.jpg"
-        }
-      ],
-      "trailer": {
-        "key": "iRBOOvpoPLI",
-        "name": "入银幕，闯人间，与诸君见面。《落凡尘》定档预告 | MadeByBilibili",
-        "site": "YouTube",
-        "type": "Trailer"
-      }
-    },
-    {
-      "id": 1303034,
-      "title": "生日快乐",
-      "originalTitle": "عيد ميلاد سعيد",
-      "year": 2026,
-      "releaseDate": "2026-09-18",
-      "rating": 7.8,
-      "voteCount": 6,
-      "overview": "八岁的小女孩托哈在开罗一个富裕家庭当童工女仆，并与雇主的女儿奈莉建立了特殊的联系。从未庆祝过自己生日的托哈下定决心要为奈莉举办一场完美的生日派对，她暗自希望借此体验到自己从未感受过的快乐。",
-      "poster": "https://image.tmdb.org/t/p/w500/4BL6RXKImeTkh7dffmHkopIIFZd.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/A0qsoBy3S4SzmPOVv6AwpIMLxdq.jpg",
-      "genres": [
-        "剧情"
-      ],
-      "runtime": 91,
-      "tagline": "一场生日，两个世界。",
-      "status": "Released",
-      "originalLanguage": "ar",
-      "productionCompanies": [
-        "SkyLimit Studio",
-        "Film Square",
-        "Immersive Studios",
-        "Foxxhole Productions"
-      ],
-      "director": {
-        "id": 4768033,
-        "name": "Sarah Goher"
-      },
-      "cast": [
-        {
-          "id": 226912,
-          "name": "نيللى كريم",
-          "character": "Laila",
-          "profile": "https://image.tmdb.org/t/p/w185/6URqCTsDW1bPTCRGfyIKUtavDJY.jpg"
-        },
-        {
-          "id": 5377503,
-          "name": "Doha Ramadan",
-          "character": "Toha",
-          "profile": null
-        },
-        {
-          "id": 226924,
-          "name": "شريف سلامة",
-          "character": "Asser",
-          "profile": "https://image.tmdb.org/t/p/w185/1KK2HlLD8m7B0qhOb7OJmvUzGCl.jpg"
-        },
-        {
-          "id": 141003,
-          "name": "حنان مطاوع",
-          "character": "Nadia",
-          "profile": "https://image.tmdb.org/t/p/w185/3Nl6UYi2fgswbZDL4B5NZEXRPyM.jpg"
-        },
-        {
-          "id": 1196486,
-          "name": "حنان يوسف",
-          "character": "Grandmother",
-          "profile": "https://image.tmdb.org/t/p/w185/3VwLYLFNDDLI26lWrxWEt5FXZfD.jpg"
-        },
-        {
-          "id": 1574798,
-          "name": "Aly Sobhy",
-          "character": "Toktok Kidnapper",
-          "profile": "https://image.tmdb.org/t/p/w185/rdfCcZOwbfA1tgOilGfzfelBtHv.jpg"
-        },
-        {
-          "id": 4588316,
-          "name": "جهاد حسام الدين",
-          "character": "Clothing Store Seller",
-          "profile": "https://image.tmdb.org/t/p/w185/rZiDUJHugPQBIlB6QL0YdW1vztD.jpg"
-        },
-        {
-          "id": 2537153,
-          "name": "Hazem Ehab",
-          "character": "Cake Shop Cashier",
-          "profile": "https://image.tmdb.org/t/p/w185/pQerOJHnJeaDklPJgerpWiSAnl1.jpg"
-        }
-      ],
-      "trailer": null
-    },
-    {
-      "id": 1130410,
-      "title": "刺客：代号37",
-      "originalTitle": "37 : L'Ombre et la Proie",
-      "year": 2026,
-      "releaseDate": "2026-10-28",
-      "rating": 5.7,
-      "voteCount": 29,
-      "overview": "文森特是一名卡车司机，做着平凡的工作，努力养家糊口。他的卡车司机朋友弗雷多在开车时被枪杀，而凶手尚未找到。噩耗发生后的某一天，文森特在开车路上遇到一名想要搭便车的孕妇。她自称“37”，脾气暴躁，情绪十分不稳定，更糟糕的是，她的手里还拿着一把自动枪！37用枪指着文森特，要求他一直往前开，开到卡车没油为止。如果文森特拒绝配合，她就会立刻开枪杀了他。而这一切并不像表面看起来那么简单……文森特目睹了一场警察枪击事件，同时被锁进了冷藏拖车里，为了保住自己的性命，回到家人身边，文森特会不惜一切代价，想方设法逃离。貌似毫无关联的人物却有千丝万缕的联系，众人发现自己被卷入一场错综复杂的犯罪大计。37针对文森特的原因以及名字背后的悲剧、犯罪的元凶，被逐渐揭露。真正的黑暗从不是突如其来的暴力，而是藏在人心深处的秘密与执念。当真相的碎片逐渐拼凑，才发现伤害与救赎、罪恶与清白往往相互缠绕。唯有直面过往的创伤，才能打破仇恨的循环，在绝境中寻得一线生机。",
-      "poster": "https://image.tmdb.org/t/p/w500/eddIArb9ExNEPS1nqWv5bjwlW06.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/nF8r2UoS05ltpLRHbKa4a5os9gC.jpg",
-      "genres": [
-        "惊悚",
-        "剧情"
-      ],
-      "runtime": 93,
-      "tagline": null,
-      "status": "Released",
-      "originalLanguage": "fr",
-      "productionCompanies": [
-        "Parasomnia Productions",
-        "Moana Films",
-        "Sony Pictures Entertainment France"
-      ],
-      "director": {
-        "id": 1578569,
-        "name": "Arthur Môlard"
-      },
-      "cast": [
-        {
-          "id": 1907184,
-          "name": "Guillaume Pottier",
-          "character": "Vincent",
-          "profile": "https://image.tmdb.org/t/p/w185/vvryO6RfFen4B5ZLeFBfe6MdCga.jpg"
-        },
-        {
-          "id": 2260644,
-          "name": "Mélodie Wakivuamina",
-          "character": "37",
-          "profile": "https://image.tmdb.org/t/p/w185/kHTZRXDoD6wZdfzDIxPtoOECsPz.jpg"
-        },
-        {
-          "id": 551791,
-          "name": "Agnès Sourdillon",
-          "character": "Patti",
-          "profile": "https://image.tmdb.org/t/p/w185/xK0IldLZ0SCjO1eShwGJnvsyUmu.jpg"
-        },
-        {
-          "id": 1167058,
-          "name": "Arnaud Churin",
-          "character": "Fredo",
-          "profile": "https://image.tmdb.org/t/p/w185/cHzP8q8ph3XqOa9NzBYj3FOIUNT.jpg"
-        },
-        {
-          "id": 47801,
-          "name": "Christophe Vandevelde",
-          "character": "Carlos",
-          "profile": "https://image.tmdb.org/t/p/w185/14k1eNnLkCBHpaqDIpsNYP0xjDb.jpg"
-        },
-        {
-          "id": 2535180,
-          "name": "Ary Gabison",
-          "character": "Pepito",
-          "profile": "https://image.tmdb.org/t/p/w185/2rvGjQZYcs8AT4tyT130iFZturm.jpg"
-        },
-        {
-          "id": 2955651,
-          "name": "Sandra Macedo",
-          "character": "Flo, la tenancière",
-          "profile": null
-        },
-        {
-          "id": 3253423,
-          "name": "Lisa Perrio",
-          "character": "Mélanie",
-          "profile": null
         }
       ],
       "trailer": null
